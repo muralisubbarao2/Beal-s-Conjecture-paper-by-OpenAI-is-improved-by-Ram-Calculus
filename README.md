@@ -12,4 +12,6 @@ The deductions use specified inputs from the December 14 manuscripts. They do no
 proofs of those manuscripts. We explain the mathematical mechanism of each improvement,
 compare its scope with its numerical evidence, and identify the next checks needed. A fresh replay
 reproduces the exact search counts but reverses the ordering of the two timings. This distinction
-between fewer candidates and faster execution is important in evaluating the
+between fewer candidates and faster execution is important in evaluating the results.
+
+Lean formalization is included for one of the papers.
